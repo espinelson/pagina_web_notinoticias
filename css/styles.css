@@ -38,16 +38,18 @@ body{
 
 /*este es para el ancho y largo del color del fondo el inicio ciencia y rando contacto*/
 .navegacion-principal {
-    padding: 1rem;
+    padding: 0rem;/*esto es para el tamaño de la barra en contra del sombreado*/
     display: flex;
     justify-content: space-around;
 }
-
+/*barra de navegacion*/
 .navegacion-principal a{
     color: var(--blanco);
     text-decoration: none;
+    font-size: 2rem;
+    font-weight: 700;
+    padding: 2rem ; /*ancho en eje y de la barra de navegacion*/
 }
 .navegacion-principal a:hover{
-    color: var(--primario);
-    text-decoration: none;
+    background-color: var(--primario);
 }
